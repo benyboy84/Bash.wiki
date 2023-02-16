@@ -57,7 +57,7 @@ Following are the illegal variable names as they have numbers as the first chara
 It is not a good practice to use reserved keywords like if, else, while, for, until, case, etc as a variable name. Though it doesn’t give any errors it is still a bad practice and can easily mess up the readability of the shell script and cause certain bugs in some cases. 
 
 The reserved words in shell/bash scripting are as follows:
-```shell
+```
 if
 elif
 else
