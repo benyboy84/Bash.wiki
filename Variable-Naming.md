@@ -2,6 +2,14 @@
 
 Variables are quite important in any script or program, so we need to understand what is the convention to name these variables. There are certain rules and standards to keep in mind while giving names to the variables in Shell scripting. In this article, we will discuss and list down all the rules and conventions to declare a variable name in Shell/Bash scripting.
 
+Based on the following rule, this is my recommendation for the variable naming.
+1. Environment variable must be all upper case
+2. Local variables must be all lower case
+3. Use snake_case to seperate words in variable name
+5. Never use special characters or reserved words
+6. Never start your variablle name with an `_`
+7. If needed, put the number at the end of the variable name
+
 ## Rule 1: A variable name can have letters, numbers, and underscores
 
 A variable name can be alphanumeric i.e alphabets and numbers along with an underscore. You can use lowercase or uppercased alphabets in the name. We can use the underscore character at any position in the variable name. 
@@ -84,3 +92,29 @@ This will generate an error as the shell interpreter will treat the word first a
 ```shell
 first_name="John"
 ```
+
+## Rule 7: Variable are case sensitive
+
+Variable names are case sensitive. If you use a combination of upper and lower case letters such as camelCase style, this must always be respected.
+
+**For example:**
+In the following cases, the echo command will display nothing:
+
+```shell
+displayName="John"
+echo $DisplayName
+```
+
+You must respect the case of each character of the name of the verifiable so that it is recognized:
+```shell
+displayName="John"
+echo $displayName
+```
+
+## Standard 1: camelCase
+
+## Standard 2: snake_case
+
+## Standard 3: All upper case
+
+## Standard 4: All lower case
