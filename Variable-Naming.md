@@ -3,12 +3,12 @@
 Variables are quite important in any script or program, so we need to understand what is the convention to name these variables. There are certain rules and standards to keep in mind while giving names to the variables in Shell scripting. In this article, we will discuss and list down all the rules and conventions to declare a variable name in Shell/Bash scripting.
 
 Based on the following rule, this is my recommendation for the variable naming.
-1. Environment variable must be all upper case
-2. Local variables must be all lower case
-3. Use snake_case to seperate words in variable name
-5. Never use special characters or reserved words
-6. Never start your variablle name with an `_`
-7. If needed, put the number at the end of the variable name
+>1. Environment variable must be all upper case
+>2. Local variables must be all lower case
+>3. Use snake_case to seperate words in variable name
+>5. Never use special characters or reserved words
+>6. Never start your variablle name with an `_`
+>7. If needed, number must be at the end of the variable name
 
 ## Rule 1: A variable name can have letters, numbers, and underscores
 
